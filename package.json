@@ -1,0 +1,17 @@
+{
+  "name": "rekognition-labels-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "labelVideoFromS3Bucket.js",
+  "scripts": {
+    "start": "node compareFaces.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-rekognition": "^3.528.0",
+    "@aws-sdk/client-sns": "^3.787.0",
+    "@aws-sdk/client-sqs": "^3.787.0",
+    "@aws-sdk/credential-providers": "^3.528.0",
+    "aws-sdk": "^2.1692.0",
+    "dotenv": "^16.x"
+  }
+}
